@@ -96,6 +96,7 @@
     'Building Computer Vision Systems',
     'Training YOLO Models',
     'Developing LLM Applications',
+    'Building Agentic RAG Systems',
     'Deep Learning Research',
     'FastAPI Backend Engineering'
   ];

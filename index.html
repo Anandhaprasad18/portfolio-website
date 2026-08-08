@@ -7,7 +7,7 @@
   <title>Anandha Prasad S — AI / ML Engineer</title>
 
   <!-- ===== SEO ===== -->
-  <meta name="description" content="Anandha Prasad S — AI/ML Engineer specializing in Computer Vision, Deep Learning, YOLO-based object detection and LLM-integrated systems.">
+  <meta name="description" content="Anandha Prasad S — AI/ML Engineer specializing in Computer Vision, Deep Learning, YOLO-based object detection, and agentic RAG / LLM-integrated systems.">
   <meta name="author" content="Anandha Prasad S">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://my-portfolio-usrl.onrender.com">
@@ -15,14 +15,14 @@
   <!-- ===== Open Graph ===== -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Anandha Prasad S — AI / ML Engineer">
-  <meta property="og:description" content="AI/ML Engineer specializing in Computer Vision, Deep Learning, YOLO-based object detection and LLM-integrated systems.">
+  <meta property="og:description" content="AI/ML Engineer specializing in Computer Vision, Deep Learning, YOLO-based object detection, and agentic RAG / LLM-integrated systems.">
   <meta property="og:url" content="https://my-portfolio-usrl.onrender.com">
   <meta property="og:image" content="assets/images/og-cover.png">
 
   <!-- ===== Twitter Card ===== -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Anandha Prasad S — AI / ML Engineer">
-  <meta name="twitter:description" content="AI/ML Engineer specializing in Computer Vision, Deep Learning, YOLO-based object detection and LLM-integrated systems.">
+  <meta name="twitter:description" content="AI/ML Engineer specializing in Computer Vision, Deep Learning, YOLO-based object detection, and agentic RAG / LLM-integrated systems.">
   <meta name="twitter:image" content="assets/images/og-cover.png">
 
   <!-- ===== Theme / Favicon ===== -->
@@ -100,7 +100,8 @@
           <p class="hero-desc">
             Computer Science Engineering student specializing in AI &amp; Machine Learning, focused on computer
             vision, deep learning research and applied backend systems. Currently researching SAR ship detection
-            with YOLO-based architectures and building LLM-integrated products with FastAPI.
+            with YOLO-based architectures, and building agentic RAG systems and LLM-integrated products with
+            FastAPI, LangChain, and LangGraph.
           </p>
 
           <div class="hero-actions">
@@ -145,9 +146,9 @@
             </p>
             <p>
               My interests center on <strong>computer vision</strong>, <strong>deep learning</strong>,
-              <strong>large language model applications</strong>, and the backend systems that hold applied AI
+              <strong>generative AI and agentic RAG systems</strong>, and the backend systems that hold applied AI
               products together. I currently research SAR ship detection using YOLO-based architectures, and I build
-              end-to-end systems — from model training to FastAPI-backed deployment.
+              end-to-end systems — from model training to FastAPI, LangChain, and LangGraph-backed deployment.
             </p>
             <p>
               I hold a published Indian patent for an AI-enabled robotic ultrasound stabilizer designed for rural
@@ -170,7 +171,7 @@
               <span class="stat-label mono">Patent Published</span>
             </div>
             <div class="stat-card">
-              <span class="stat-num" data-count="3">0</span>
+              <span class="stat-num" data-count="2">0</span>
               <span class="stat-label mono">Research &amp; Internships</span>
             </div>
           </div>
@@ -214,26 +215,6 @@
           <li class="timeline-item reveal">
             <div class="timeline-card card">
               <div class="timeline-top">
-                <h3 class="timeline-role">Web Development Intern — Project Contributor</h3>
-                <span class="timeline-date mono">Dec 2025</span>
-              </div>
-              <p class="timeline-org mono">8Queens Software Pvt. Ltd</p>
-              <p class="timeline-desc">
-                Developed a multi-page construction industry website using Firebase, reducing backend setup time
-                by roughly 40%. Optimized performance with Grunt automation, improving page load speed by about
-                30%, and integrated Three.js for interactive 3D visualizations.
-              </p>
-              <div class="chip-row">
-                <span class="chip">Firebase</span>
-                <span class="chip">Three.js</span>
-                <span class="chip">Grunt</span>
-              </div>
-            </div>
-          </li>
-
-          <li class="timeline-item reveal">
-            <div class="timeline-card card">
-              <div class="timeline-top">
                 <h3 class="timeline-role">App Development Trainer &amp; Mentor</h3>
                 <span class="timeline-date mono">Jan &amp; Jul 2025</span>
               </div>
@@ -261,7 +242,39 @@
 
         <div class="projects-grid">
 
-          <!-- Featured project -->
+          <!-- Featured project: AI Research Copilot -->
+          <article class="project-card featured card reveal">
+            <div class="project-top">
+              <div>
+                <h3 class="project-name">AI Research Copilot</h3>
+                <p class="project-meta mono">FastAPI · LangGraph · Per-user RAG</p>
+              </div>
+              <span class="pill">Featured</span>
+            </div>
+            <p class="project-desc">
+              A FastAPI research assistant that routes every question through a LangGraph state machine, deciding
+              per-query whether to answer from the active PDF's FAISS index, fall back to a DuckDuckGo web search,
+              or blend both into a hybrid response. Each logged-in user gets an isolated document store and vector
+              cache under <code>data/users/&lt;username&gt;</code>, so multiple people can run separate knowledge
+              bases against the same backend without their context bleeding into each other. Runs on Groq for
+              inference, HuggingFace for embeddings, with a vanilla-JS frontend for upload, document switching,
+              and chat served directly off FastAPI.
+            </p>
+            <div class="chip-row">
+              <span class="chip">FastAPI</span>
+              <span class="chip">LangGraph</span>
+              <span class="chip">LangChain</span>
+              <span class="chip">FAISS</span>
+              <span class="chip">Groq</span>
+              <span class="chip">HuggingFace Embeddings</span>
+            </div>
+            <a class="project-link mono" href="https://github.com/Anandhaprasad18/AI_Research_Copilot" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.32.1-2.75 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .28.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+              View on GitHub
+            </a>
+          </article>
+
+          <!-- Featured project: Zynxo -->
           <article class="project-card featured card reveal">
             <div class="project-top">
               <div>
@@ -285,7 +298,7 @@
             </a>
           </article>
 
-          <!-- Project 2 -->
+          <!-- Project: SAR Ship Detection Research -->
           <article class="project-card card reveal">
             <div class="project-top">
               <div>
@@ -309,7 +322,7 @@
             </a>
           </article>
 
-          <!-- Project 3 -->
+          <!-- Project: Automated AI Ultrasound Robot -->
           <article class="project-card card reveal">
             <div class="project-top">
               <div>
@@ -319,8 +332,8 @@
             </div>
             <p class="project-desc">
               A 5-DOF robotic arm for autonomous ultrasound scanning, combining computer vision and deep learning
-              for feature detection and image acquisition. Improved image clarity by roughly 22% via PSNR-driven
-              optimization for rural healthcare deployment.
+              for feature detection and image acquisition, with intelligent trimester-specific detection targeting
+              deployment in rural and low-resource healthcare environments.
             </p>
             <div class="chip-row">
               <span class="chip">Computer Vision</span>
@@ -329,7 +342,7 @@
             </div>
           </article>
 
-          <!-- Project 4 -->
+          <!-- Project: Solveathon -->
           <article class="project-card card reveal">
             <div class="project-top">
               <div>
@@ -369,6 +382,17 @@
           </div>
 
           <div class="skill-group card reveal">
+            <h3 class="skill-group-title mono">Generative AI &amp; LLMs</h3>
+            <div class="chip-row">
+              <span class="chip">Large Language Models</span>
+              <span class="chip">Generative AI</span>
+              <span class="chip">Agentic AI</span>
+              <span class="chip">RAG</span>
+              <span class="chip">Prompt Engineering</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
             <h3 class="skill-group-title mono">AI &amp; Computer Vision</h3>
             <div class="chip-row">
               <span class="chip">TensorFlow</span>
@@ -379,17 +403,42 @@
               <span class="chip">Deep Learning</span>
               <span class="chip">Machine Learning</span>
               <span class="chip">Computer Vision</span>
-              <span class="chip">LLMs</span>
             </div>
           </div>
 
           <div class="skill-group card reveal">
-            <h3 class="skill-group-title mono">Backend</h3>
+            <h3 class="skill-group-title mono">Frameworks &amp; Backend</h3>
             <div class="chip-row">
+              <span class="chip">LangChain</span>
+              <span class="chip">LangGraph</span>
               <span class="chip">FastAPI</span>
               <span class="chip">Flask</span>
+              <span class="chip">REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-group-title mono">Retrieval &amp; Vector Search</h3>
+            <div class="chip-row">
+              <span class="chip">FAISS</span>
+              <span class="chip">Vector Databases</span>
+              <span class="chip">Embeddings</span>
+              <span class="chip">Semantic Search</span>
+              <span class="chip">Hybrid Search</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-group-title mono">Tools &amp; Platforms</h3>
+            <div class="chip-row">
               <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
               <span class="chip">Docker</span>
+              <span class="chip">Figma</span>
+              <span class="chip">MIT App Inventor</span>
+              <span class="chip">Render</span>
+              <span class="chip">Groq API</span>
+              <span class="chip">Roboflow</span>
             </div>
           </div>
 
